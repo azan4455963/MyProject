@@ -1,0 +1,6 @@
+{
+  "name": "NOVAMART",
+  "description": "Aetheric Luxury Retail Ecosystem - A curated digital experience of premium and physical artifacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100;200;300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sora", system-ui, -apple-system, sans-serif;
+  --font-display: "Sora", sans-serif;
+  --font-body: "Sora", sans-serif;
+  --color-brand-light: #FDF8F8;
+  --color-brand-border: rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    background-color: #FDF8F8;
+    color: #1C1B1B;
+    font-family: "Sora", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    transition: background-color 0.8s ease;
+  }
+}
+
+.glass-card {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.7);
+  border: 0.5px solid rgba(0, 0, 0, 0.05);
+}
+
+.glass-card-dark {
+  backdrop-filter: blur(20px);
+  background: rgba(20, 19, 19, 0.85);
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Premium Background Complex Animations */
+@keyframes drift {
+  0% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+  33% { transform: translate(30px, -50px) scale(1.1) rotate(120deg); }
+  66% { transform: translate(-20px, 20px) scale(0.95) rotate(240deg); }
+  100% { transform: translate(0px, 0px) scale(1) rotate(360deg); }
+}
+
+@keyframes slow-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes shimmer-gold {
+  0% { opacity: 0.25; transform: scale(0.98); }
+  50% { opacity: 0.6; transform: scale(1.02); }
+  100% { opacity: 0.25; transform: scale(0.98); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8) translateY(0); }
+  50% { opacity: 0.95; transform: scale(1.2) translateY(-5px); }
+}
+
+@keyframes wave-flow {
+  0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  34% { border-radius: 70% 30% 50% 50% / 30% 60% 45% 70%; }
+  67% { border-radius: 50% 60% 35% 65% / 50% 40% 60% 40%; }
+  100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+}
+
+.animate-drift-slow {
+  animation: drift 25s infinite ease-in-out;
+}
+
+.animate-drift-reverse {
+  animation: drift 30s infinite ease-in-out reverse;
+}
+
+.animate-wave-flow {
+  animation: wave-flow 18s infinite ease-in-out;
+}
+
+.animate-sparkle-1 {
+  animation: sparkle 4s infinite ease-in-out;
+}
+
+.animate-sparkle-2 {
+  animation: sparkle 5.5s infinite ease-in-out 1s;
+}
+
+.animate-sparkle-3 {
+  animation: sparkle 6.8s infinite ease-in-out 2s;
+}
+
+.animate-slow-spin-gold {
+  animation: slow-spin 120s infinite linear;
+}
+
+/* Centralized Atmosphere Adapter for Dark/Cosmic & Aurora theme support */
+[data-atmosphere="midnight-velvet"] .bg-white {
+  background-color: rgba(20, 19, 19, 0.85) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-atmosphere="midnight-velvet"] .bg-neutral-50 {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+}
+
+[data-atmosphere="midnight-velvet"] .bg-neutral-100 {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+[data-atmosphere="midnight-velvet"] .border-neutral-100,
+[data-atmosphere="midnight-velvet"] .border-neutral-200 {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-atmosphere="midnight-velvet"] input,
+[data-atmosphere="midnight-velvet"] select {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+}
+
+[data-atmosphere="midnight-velvet"] .text-neutral-900,
+[data-atmosphere="midnight-velvet"] .text-\[\#1a1c1c\],
+[data-atmosphere="midnight-velvet"] .text-neutral-800 {
+  color: #ffffff !important;
+}
+
+[data-atmosphere="midnight-velvet"] .text-neutral-550,
+[data-atmosphere="midnight-velvet"] .text-neutral-500,
+[data-atmosphere="midnight-velvet"] .text-neutral-600 {
+  color: #a1a1aa !important;
+}
+
+[data-atmosphere="midnight-velvet"] .hover\:bg-neutral-50:hover,
+[data-atmosphere="midnight-velvet"] .hover\:bg-neutral-100:hover,
+[data-atmosphere="midnight-velvet"] .group:hover .group-hover\:bg-neutral-50,
+[data-atmosphere="midnight-velvet"] .group:hover .group-hover\:bg-neutral-100 {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Subtle adjustment for aurora-emerald */
+[data-atmosphere="aurora-emerald"] .bg-white {
+  background-color: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(15, 118, 110, 0.06) !important;
+}
+
+
